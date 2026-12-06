@@ -1,3 +1,5 @@
+> **Archived.** This 2020 documentation is no longer maintained, and the product it describes is no longer offered. Do not follow its setup steps: the domains it names (such as `charge.io`) are no longer operated by the project.
+
 ![Alt text](/images/charge_primary.png?raw=true 'Charge_logo')
 
 <h1 align="center">
